@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Movie Recommendation App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+  <button id="dark-mode-btn">Dark Mode</button>
+
+  <h1>Movie Recommendation App</h1>
+  <p>Choose your mood and get movie suggestions instantly.</p>
+</header>
+
+    <section class="mood-section">
+      <h2>How are you feeling today?</h2>
+
+      <div class="mood-buttons">
+        <button>Happy</button>
+        <button>Sad</button>
+        <button>Romantic</button>
+        <button>Thriller</button>
+        <button>Motivated</button>
+      </div>
+    </section>
+
+    <section class="movie-section">
+  <h2>Recommended Movies</h2>
+
+  <input
+    type="text"
+    id="search-input"
+    placeholder="Search movie by name or genre..."
+  />
+  <select id="rating-filter">
+  <option value="0">All Ratings</option>
+  <option value="7">7+ Rating</option>
+  <option value="8">8+ Rating</option>
+  <option value="9">9+ Rating</option>
+</select>
+ <select id="language-filter">
+  <option value="All">All Languages</option>
+  <option value="Telugu">Telugu</option>
+  <option value="Hindi">Hindi</option>
+  <option value="English">English</option>
+</select>
+      <div id="movie-list" class="movie-list">
+        <p>Select a mood to see movie recommendations.</p>
+      </div>
+    </section>
+    <section class="watchlist-section">
+  <h2>My Watchlist</h2>
+
+  <div id="watchlist" class="watchlist">
+    <p>No movies saved yet.</p>
+  </div>
+</section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
